@@ -72,6 +72,10 @@ August (August Home) makes Wi-Fi smart locks, keypads, doorbell cameras, and the
 
 Everything profiled for August is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/august/](https://apis.io/providers/august/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [August GraphQL API](https://apis.io/apis/august/august-graphql-api/) — GraphQL API for August Home services
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
