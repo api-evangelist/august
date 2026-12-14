@@ -98,6 +98,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://august.com)
 - [Documentation](https://developer.august.com/)
+- [API reference](https://developer.august.com/)
 - [Pricing](https://august.com/pages/shop-all-products)
 - [Sign up](https://august.com/account)
 - [Support](https://support.august.com/)
